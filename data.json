@@ -1,0 +1,76 @@
+{
+  "adminKey": "530f9d4821",
+  "settings": {
+    "imposterCount": "auto",
+    "revealImposterCount": true,
+    "impostersKnowEachOther": false,
+    "showCategoryToImposter": true,
+    "showHintToImposter": true,
+    "wordSource": "mix",
+    "enabledCategories": [
+      "Food",
+      "Indian Food",
+      "Animals",
+      "Places",
+      "Countries & Cities",
+      "Jobs",
+      "Sports & Games",
+      "Household Objects",
+      "Tech & Office",
+      "Movies & Shows",
+      "Bollywood",
+      "Vehicles",
+      "Nature",
+      "Clothing & Accessories",
+      "Music & Instruments",
+      "Festivals & Events",
+      "Fantasy & Fiction"
+    ],
+    "clueMode": "typed",
+    "clueTimer": 45,
+    "clueRounds": 1,
+    "voteTimer": 60,
+    "hostPlays": true,
+    "imposterNeverFirst": true,
+    "allowImposterGuess": false,
+    "lastChanceGuess": true,
+    "allowFriendWords": true,
+    "locked": false
+  },
+  "customWords": [],
+  "friendWords": [
+    {
+      "id": "04a94215d1ef",
+      "word": "vikram bhati",
+      "hint": "AI",
+      "by": "aa2b1509fc4149ef8c2f02f1910cb7e4",
+      "byName": "Suyash Pathak"
+    }
+  ],
+  "scores": {
+    "aman mulani": {
+      "name": "aman mulani",
+      "points": 2,
+      "wins": 1,
+      "games": 1
+    },
+    "vikram": {
+      "name": "vikram",
+      "points": 0,
+      "wins": 0,
+      "games": 1
+    },
+    "suyash pathak": {
+      "name": "Suyash Pathak",
+      "points": 0,
+      "wins": 0,
+      "games": 1
+    }
+  },
+  "usedWords": [
+    "panipuri",
+    "cholebhature",
+    "rajkumardubey"
+  ],
+  "nextWord": null
+}
